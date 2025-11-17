@@ -1,0 +1,30 @@
+# MCP协议实现
+mcp>=1.0.0
+
+# DNS解析
+dnspython>=2.4.0
+
+# 网络工具
+# python-nmap>=0.7.1  # Windows系统下可能有兼容性问题
+scapy>=2.5.0
+
+# IP地址处理
+ipaddress>=1.0.0
+
+# HTTP请求
+requests>=2.31.0
+
+# 异步支持
+asyncio>=3.4.3
+
+# 数据验证
+jsonschema>=4.17.0
+
+# 配置管理
+pyyaml>=6.0.1
+
+# 日志处理
+colorlog>=6.7.0
+
+# 性能监控
+psutil>=5.9.0

@@ -1,0 +1,54 @@
+{
+  "locations": [
+    {
+      "start_ip": "1.0.0.0",
+      "end_ip": "1.0.0.255",
+      "country": "澳大利亚",
+      "region": "昆士兰州",
+      "city": "布里斯班",
+      "isp": "Cloudflare",
+      "latitude": -27.4679,
+      "longitude": 153.0328
+    },
+    {
+      "start_ip": "8.8.8.0",
+      "end_ip": "8.8.8.255",
+      "country": "美国",
+      "region": "加利福尼亚州",
+      "city": "山景城",
+      "isp": "Google",
+      "latitude": 37.3861,
+      "longitude": -122.0839
+    },
+    {
+      "start_ip": "114.114.0.0",
+      "end_ip": "114.114.255.255",
+      "country": "中国",
+      "region": "江苏省",
+      "city": "南京市",
+      "isp": "南京信风",
+      "latitude": 32.0603,
+      "longitude": 118.7969
+    },
+    {
+      "start_ip": "180.76.0.0",
+      "end_ip": "180.76.255.255",
+      "country": "中国",
+      "region": "北京市",
+      "city": "北京市",
+      "isp": "百度",
+      "latitude": 39.9042,
+      "longitude": 116.4074
+    },
+    {
+      "start_ip": "223.5.5.0",
+      "end_ip": "223.5.5.255",
+      "country": "中国",
+      "region": "浙江省",
+      "city": "杭州市",
+      "isp": "阿里巴巴",
+      "latitude": 30.2741,
+      "longitude": 120.1551
+    }
+  ]
+}
